@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: arial, sans-serif;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100vh;
+    background-image: url(buil.png);
+}
+   
+
+.nav-header {
+    backdrop-filter: blur(3px);
+    width: 100%;
+    height: 50px;
+    box-shadow: 0px 0px 10px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.nav-header ul {
+    display: flex;
+    background: -moz-linear-gradient (to left ,black,blue);
+}
+
+.nav-header li {
+    margin: 20px;
+    margin-left: 80px;
+    
+}
+
+.nav-header a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+.product-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  /* 4 columns */
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 150px;
+}
+
+.product-card {
+    background-color: #523d3d;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card .buy-now {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.product-card .buy-now:hover {
+    background-color: #218838;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 1200px) {
+    .product-gallery {
+        grid-template-columns: repeat(3, 1fr);  /* 3 columns for medium screens */
+    }
+}
+
+@media (max-width: 768px) {
+    .product-gallery {
+        grid-template-columns: repeat(2, 1fr);  /* 2 columns for smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .product-gallery {
+        grid-template-columns: 1fr;  /* 1 column for mobile */
+    }
+}
